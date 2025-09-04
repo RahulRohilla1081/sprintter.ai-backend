@@ -1,0 +1,8 @@
+mcp[cli]
+httpx
+openai
+fastmcp
+fastapi
+openai-whisper
+kafka-python-ng
+mysql-connector-python
